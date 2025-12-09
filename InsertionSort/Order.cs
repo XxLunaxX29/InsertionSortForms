@@ -18,6 +18,7 @@ namespace InsertionSort
                 while (j >= 0 && array[j] > actual)
                 {
                     array[j + 1] = array[j];
+                    array[j] = actual;
                     j--;
                 }
                 
