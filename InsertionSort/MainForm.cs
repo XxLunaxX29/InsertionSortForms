@@ -23,8 +23,8 @@ namespace InsertionSort
             }
 
             int[] array = new int[size];
-            for (int i = 0; i <= size; i++)
-                array[i] = random.Next(0, 100);
+            for (int i = 0; i < size; i++)
+                array[i] = random.Next(0, 101);
 
             txtOriginal.Text = string.Join(", ", array);
 
