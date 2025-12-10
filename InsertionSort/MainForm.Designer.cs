@@ -78,7 +78,7 @@ namespace InsertionSort
             // 
             lblOriginal.Location = new Point(20, 70);
             lblOriginal.Name = "lblOriginal";
-            lblOriginal.Size = new Size(100, 23);
+            lblOriginal.Size = new Size(129, 23);
             lblOriginal.TabIndex = 5;
             lblOriginal.Text = "Arreglo original:";
             // 
@@ -86,7 +86,7 @@ namespace InsertionSort
             // 
             lblSorted.Location = new Point(20, 210);
             lblSorted.Name = "lblSorted";
-            lblSorted.Size = new Size(100, 23);
+            lblSorted.Size = new Size(149, 23);
             lblSorted.TabIndex = 6;
             lblSorted.Text = "Arreglo ordenado:";
             // 
