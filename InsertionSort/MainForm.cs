@@ -10,6 +10,8 @@ namespace InsertionSort
         public MainForm()
         {
             InitializeComponent();
+            txtSize.Focus();
+
         }
 
         private void btnGenerate_Click(object sender, EventArgs e)
@@ -31,11 +33,13 @@ namespace InsertionSort
             Order.InsertSort(array);
 
             txtSorted.Text = string.Join(", ", array);
+
+            txtSize.Clear();
+            txtSize.Focus();
         }
 
         private void MainForm_Load(object sender, EventArgs e)
         {
-
         }
 
     }
