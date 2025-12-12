@@ -1,13 +1,17 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Diagnostics.Eventing.Reader;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
 namespace InsertionSort
-{
+{ 
     internal class Order
     {
+        public static long SwapCount = 0;
+        public static long ComparisonCount  = 0;
+  
         public static void InsertSort(int[] array)
         {
             for (int i = 1; i < array.Length; i++)
@@ -15,13 +19,21 @@ namespace InsertionSort
                 int actual = array[i]; 
                 int j = i - 1;
 
-                while (j >= 0 && array[j] > actual)
+                while (j >= 0)
                 {
-                    array[j + 1] = array[j];
-                    j--;
+                    ComparisonCount++;
+                    if (array[j] > actual)
+                    {
+                        array[j + 1] = array[j];
+                        SwapCount++;
+                        j--;
+                    }
+                    else
+                    {
+                        break;
+                    }
                 }
-                
-                array[j + 1] = actual;
+                        array[j + 1] = actual;
             }
         }
     }

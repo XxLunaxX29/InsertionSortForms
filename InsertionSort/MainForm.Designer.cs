@@ -32,6 +32,12 @@ namespace InsertionSort
             lblSize = new Label();
             lblOriginal = new Label();
             lblSorted = new Label();
+            txtSwapsCount = new TextBox();
+            txtComparisonCount = new TextBox();
+            label1 = new Label();
+            label2 = new Label();
+            txtTime = new TextBox();
+            label3 = new Label();
             SuspendLayout();
             // 
             // txtSize
@@ -90,9 +96,63 @@ namespace InsertionSort
             lblSorted.TabIndex = 6;
             lblSorted.Text = "Arreglo ordenado:";
             // 
+            // txtSwapsCount
+            // 
+            txtSwapsCount.Location = new Point(20, 365);
+            txtSwapsCount.Multiline = true;
+            txtSwapsCount.Name = "txtSwapsCount";
+            txtSwapsCount.Size = new Size(176, 68);
+            txtSwapsCount.TabIndex = 7;
+            // 
+            // txtComparisonCount
+            // 
+            txtComparisonCount.Location = new Point(226, 365);
+            txtComparisonCount.Multiline = true;
+            txtComparisonCount.Name = "txtComparisonCount";
+            txtComparisonCount.Size = new Size(176, 68);
+            txtComparisonCount.TabIndex = 8;
+            // 
+            // label1
+            // 
+            label1.Location = new Point(226, 339);
+            label1.Name = "label1";
+            label1.Size = new Size(149, 23);
+            label1.TabIndex = 9;
+            label1.Text = "Comparaciones";
+            // 
+            // label2
+            // 
+            label2.Location = new Point(20, 339);
+            label2.Name = "label2";
+            label2.Size = new Size(149, 23);
+            label2.TabIndex = 10;
+            label2.Text = "Intercambios";
+            // 
+            // txtTime
+            // 
+            txtTime.Location = new Point(441, 365);
+            txtTime.Multiline = true;
+            txtTime.Name = "txtTime";
+            txtTime.Size = new Size(176, 68);
+            txtTime.TabIndex = 11;
+            // 
+            // label3
+            // 
+            label3.Location = new Point(441, 339);
+            label3.Name = "label3";
+            label3.Size = new Size(149, 23);
+            label3.TabIndex = 12;
+            label3.Text = "Tiempo";
+            // 
             // MainForm
             // 
             ClientSize = new Size(1037, 637);
+            Controls.Add(label3);
+            Controls.Add(txtTime);
+            Controls.Add(label2);
+            Controls.Add(label1);
+            Controls.Add(txtComparisonCount);
+            Controls.Add(txtSwapsCount);
             Controls.Add(txtSize);
             Controls.Add(btnGenerate);
             Controls.Add(txtOriginal);
@@ -106,5 +166,11 @@ namespace InsertionSort
             ResumeLayout(false);
             PerformLayout();
         }
+        private TextBox txtSwapsCount;
+        private TextBox txtComparisonCount;
+        private Label label1;
+        private Label label2;
+        private TextBox txtTime;
+        private Label label3;
     }
 }
